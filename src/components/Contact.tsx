@@ -40,7 +40,7 @@ export function Contact() {
         Let's <span className="acc">build.</span>
       </h2>
       <p className="sub sr delay-3">
-        Building scalable frontend and fullstack systems, from UI to backend
+        Building scalable full-stack and AI-powered systems, from UI to backend
         focused on performance and user experience. <br />
         Generating a real-world impact.
       </p>

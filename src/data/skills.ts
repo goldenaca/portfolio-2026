@@ -27,13 +27,14 @@ export const skills: SkillsMap = {
   ],
   "Backend & Data": [
     "Node.js",
+    "Python",
     "Express",
+    "FastAPI",
     "REST APIs",
     "PostgreSQL",
     "Prisma",
-    "Firebase",
     "Supabase",
-    "Python (FastAPI)",
+    "Firebase",
   ],
   Testing: [
     "Vitest",
@@ -41,15 +42,15 @@ export const skills: SkillsMap = {
     "Unit tests",
     "Integration tests",
   ],
-  AI: [
+  "AI Engineering": [
     "LLM API integration",
+    "OpenAI API",
     "Perplexity API",
     "AI-powered search",
     "Claude Code",
     "Cursor",
   ],
   "Tools & Practices": [
-    "Git",
     "GitHub Actions",
     "GitLab",
     "Vercel",

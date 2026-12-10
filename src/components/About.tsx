@@ -16,14 +16,14 @@ export function About() {
             Technology that <span className="acc">solves real problems</span>.
           </h3>
           <p>
-            Frontend-focused full-stack engineer with 5+ years building web and
-            mobile products. I've been the sole architect of a production
-            financial platform, led LLM integrations for a New York–based
-            product, and rebuilt a dental platform used by 60,000+ people
-            across Latin America.
+            Full-stack and AI engineer with 5+ years building web and mobile
+            products end to end. I've been the sole architect of a production
+            financial platform with a built-in AI assistant, led LLM
+            integrations for a New York–based product, and rebuilt a dental
+            platform used by 60,000+ people across Latin America.
           </p>
           <p>
-            I work best on cross-functional teams where frontend meets design
+            I work best on cross-functional teams where engineering meets design
             and product — translating ambiguous requirements into concrete UI
             decisions, shipping iteratively, and leaving the codebase better
             than I found it.

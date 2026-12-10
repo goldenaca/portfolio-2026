@@ -24,11 +24,11 @@ export function Hero() {
           </span>
         </h1>
         <p className="tag reveal d3">
-          Hello — I'm Sebastian, a frontend-focused full-stack engineer with 5+
-          years building web &amp; mobile products with React, Next.js,
-          TypeScript and React Native, plus Node.js and PostgreSQL backends. I
-          focus on clean architecture, performance and user-centered interfaces
-          that are a pleasure to use.
+          Hello — I'm Sebastian, a full-stack and AI engineer with 5+ years
+          building web &amp; mobile products end to end with React, Next.js,
+          TypeScript, Node.js, Python and PostgreSQL. I focus on clean
+          architecture, performance, LLM-powered features and interfaces that
+          are a pleasure to use.
         </p>
         <div className="btns reveal d4">
           <a href="#contact">

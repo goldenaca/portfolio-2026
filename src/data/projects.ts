@@ -14,7 +14,7 @@ export const projects: Project[] = [
   {
     name: 'KeepSmiling',
     tag: 'Legacy rebuild',
-    role: 'Frontend Engineer · Bowery',
+    role: 'Full Stack Developer · Bowery',
     year: '2022',
     blurb: 'Led the redesign of a dental platform used by 60,000+ people across LATAM.',
     metrics: [
@@ -26,7 +26,7 @@ export const projects: Project[] = [
   {
     name: 'DroneUp',
     tag: 'Dashboard',
-    role: 'Software Engineer · GM2',
+    role: 'Full Stack Developer · GM2',
     year: '2023',
     blurb: 'Real-time operations dashboard used by US airspace authorities to manage drone flights.',
     metrics: [
@@ -38,7 +38,7 @@ export const projects: Project[] = [
   {
     name: 'ReKeepit',
     tag: 'Shopify widget',
-    role: 'Software Engineer · GM2',
+    role: 'Full Stack Developer · GM2',
     year: '2023',
     blurb: 'Shopify widget that turns refund requests into personalized discounts to retain customers.',
     metrics: [
@@ -50,7 +50,7 @@ export const projects: Project[] = [
   {
     name: 'MyElixa',
     tag: 'Mobile · IoT',
-    role: 'Frontend Engineer · Bowery',
+    role: 'Full Stack Developer · Bowery',
     year: '2021',
     blurb: "React Native app tracking seniors' water intake via a bottle-mounted band.",
     metrics: [
@@ -62,25 +62,25 @@ export const projects: Project[] = [
   {
     name: 'Online Procesamientos',
     tag: 'Platform',
-    role: 'Software Engineer',
-    year: '2024',
-    blurb: 'Sole architect of a platform for condominium administrators: PDF statements, email and WhatsApp notifications.',
+    role: 'AI / Full Stack Engineer',
+    year: '2026',
+    blurb: 'Sole architect of a platform for condominium administrators: PDF statements, email and WhatsApp notifications, and a built-in AI assistant.',
     metrics: [
       { v: '−40%', l: 'op. load time' },
       { v: 'E2E', l: 'front + back' },
     ],
-    stack: ['React', 'TypeScript', 'Node.js', 'Firebase'],
+    stack: ['React', 'TypeScript', 'Node.js', 'Firebase', 'OpenAI API'],
   },
   {
     name: 'Aerolab clients',
     tag: 'Product work',
-    role: 'Software Engineer · Aerolab',
+    role: 'AI / Full Stack Engineer · Aerolab',
     year: '2025',
     blurb: 'End-to-end features and LLM-powered search for a New York–based product.',
     metrics: [
       { v: '+30%', l: 'component perf' },
       { v: '50K+', l: 'users, LLM search' },
     ],
-    stack: ['Next.js', 'React', 'TypeScript', 'Perplexity API'],
+    stack: ['Next.js', 'React', 'TypeScript', 'Python', 'Perplexity API'],
   },
 ];
