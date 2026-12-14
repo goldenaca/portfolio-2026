@@ -64,7 +64,7 @@ export const projects: Project[] = [
     tag: 'Platform',
     role: 'AI / Full Stack Engineer',
     year: '2026',
-    blurb: 'Sole architect of a platform for condominium administrators: PDF statements, email and WhatsApp notifications, and a built-in AI assistant.',
+    blurb: 'Principal architect of a platform for condominium administrators: PDF statements, email and WhatsApp notifications, and a built-in AI assistant.',
     metrics: [
       { v: '−40%', l: 'op. load time' },
       { v: 'E2E', l: 'front + back' },

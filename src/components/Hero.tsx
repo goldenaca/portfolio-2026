@@ -24,7 +24,7 @@ export function Hero() {
           </span>
         </h1>
         <p className="tag reveal d3">
-          Hello — I'm Sebastian, a full-stack and AI engineer with 5+ years
+          Hello — I'm Sebastian, an AI and full-stack engineer with 5+ years
           building web &amp; mobile products end to end with React, Next.js,
           TypeScript, Node.js, Python and PostgreSQL. I focus on clean
           architecture, performance, LLM-powered features and interfaces that

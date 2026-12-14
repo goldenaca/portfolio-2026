@@ -16,9 +16,9 @@ export function About() {
             Technology that <span className="acc">solves real problems</span>.
           </h3>
           <p>
-            Full-stack and AI engineer with 5+ years building web and mobile
-            products end to end. I've been the sole architect of a production
-            financial platform with a built-in AI assistant, led LLM
+            AI and full-stack engineer with 5+ years building web and mobile
+            products end to end. I've been the principal architect of a
+            production financial platform with a built-in AI assistant, led LLM
             integrations for a New York–based product, and rebuilt a dental
             platform used by 60,000+ people across Latin America.
           </p>
